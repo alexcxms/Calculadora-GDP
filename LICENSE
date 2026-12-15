@@ -1,0 +1,37 @@
+Calculadora GDP
+Copyright (c) 2026 Alexssander Carratte. Todos os direitos reservados.
+
+LICENÇA DE USO
+
+1. PROPRIEDADE
+O código-fonte, a lógica de cálculo, as fórmulas, as metas clínicas, a
+interface, os gráficos e a documentação da Calculadora GDP ("o Software")
+são obra protegida pela Lei nº 9.609/1998 (Lei do Software) e pela
+Lei nº 9.610/1998 (Lei de Direitos Autorais). O fato de o código estar
+visível publicamente NÃO o torna de domínio público nem de código aberto.
+
+2. O QUE É PERMITIDO
+É permitido, gratuitamente, acessar e usar o Software pelo link oficial
+publicado pelo autor, para fins pessoais, educacionais ou profissionais.
+
+3. O QUE NÃO É PERMITIDO SEM AUTORIZAÇÃO ESCRITA DO AUTOR
+a) copiar, no todo ou em parte, o código-fonte ou a lógica de cálculo;
+b) modificar, adaptar ou criar obras derivadas do Software;
+c) redistribuir, publicar, hospedar ou disponibilizar o Software ou cópias
+   dele em outro endereço, aplicativo ou plataforma;
+d) vender, licenciar, sublicenciar ou usar o Software com fins comerciais;
+e) remover ou alterar este aviso de direitos autorais.
+
+4. AVISO CLÍNICO
+O Software é uma ferramenta de apoio ao cálculo e NÃO substitui o
+julgamento clínico do profissional responsável. Todos os valores devem
+ser conferidos antes de qualquer decisão sobre o paciente.
+
+5. AUSÊNCIA DE GARANTIA
+O Software é fornecido "no estado em que se encontra", sem garantia de
+qualquer tipo. O autor não se responsabiliza por danos decorrentes do uso
+do Software ou da impossibilidade de usá-lo.
+
+6. CONTATO
+Pedidos de autorização: abra uma issue em
+https://github.com/alexcxms/Calculadora-GDP
