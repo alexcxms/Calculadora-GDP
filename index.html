@@ -188,12 +188,12 @@ const PHC=(cu,v,phs,tok)=>{const L=[],a=ABK(cu,'pac',phs&&tok),pc=a.v,lac=cu.lac
  if(v<7.35){
   if(pc>45)L.push(`<b>Acidose respiratória:</b> ${pcs}, alta. Fluxo de gás do oxigenador baixo para a produção de CO₂, ou troca prejudicada na membrana. Aumentar o fluxo de gás e conferir o CO₂ exalado.${cu.vco2i>60?' O VCO₂i alto sugere produção de CO₂ aumentada, como no reaquecimento.':''}`);
   if(lac>2)L.push(`<b>Acidose metabólica com lactato alto</b> (${F(lac,1)} mmol/L): sugere oferta de O₂ insuficiente para o consumo.${hp.length?' Junto com: '+hp.join(', ')+'. Rever fluxo, Hb e PAM.':' Os índices de perfusão estão dentro das referências; considerar causas não ligadas à perfusão, como hiperglicemia, uso de adrenalina ou lactato vindo do prime.'}`);
-  else if(!(pc>45))L.push(Number.isFinite(lac)?`<b>Acidose metabólica sem lactato alto:</b> na CEC, as causas mais comuns são o excesso de cloreto do prime e das soluções (hipercloremia), a hemodiluição e a disfunção renal. Ver BE, HCO₃⁻ e cloro da gasometria (BE e HCO₃⁻ também na aba Metabolismo).`:`<b>Acidose metabólica?</b> Informe o lactato para diferenciar hipoperfusão de outras causas, como hipercloremia e hemodiluição.`);
+  else if(!(pc>45))L.push(Number.isFinite(lac)?`<b>Acidose metabólica sem lactato alto:</b> na CEC, as causas mais comuns são o excesso de cloreto do prime e das soluções (hipercloremia), a hemodiluição e a disfunção renal. Ver BE, HCO₃⁻ e cloro na gasometria; a correção com bicarbonato pelo BE está na aba Medicamentos.`:`<b>Acidose metabólica?</b> Informe o lactato para diferenciar hipoperfusão de outras causas, como hipercloremia e hemodiluição.`);
   if(pc<35)L.push(`A ${pcs} está baixa e não explica a acidose; a causa predominante é metabólica.`);
   if(!Number.isFinite(pc))L.push('Informe a PaCO₂ para diferenciar causa respiratória de metabólica.');
  }else if(v>7.45){
   if(pc<35)L.push(`<b>Alcalose respiratória:</b> ${pcs}, baixa. Fluxo de gás alto para a produção de CO₂, o que é comum na hipotermia, quando a produção de CO₂ cai. Reduzir o fluxo de gás.${phs&&tok?' Na pH-stat, pode ser preciso acrescentar CO₂ ao gás para manter o pH corrigido.':''}`);
-  else if(Number.isFinite(pc))L.push(`<b>Alcalose metabólica:</b> com ${pcs} normal ou alta, as causas mais comuns são bicarbonato administrado, citrato de hemocomponentes, hipocalemia ou ultrafiltração com reposição tamponada. Ver BE e HCO₃⁻ na aba Metabolismo.`);
+  else if(Number.isFinite(pc))L.push(`<b>Alcalose metabólica:</b> com ${pcs} normal ou alta, as causas mais comuns são bicarbonato administrado, citrato de hemocomponentes, hipocalemia ou ultrafiltração com reposição tamponada. Ver BE e HCO₃⁻ na gasometria.`);
   else L.push('Informe a PaCO₂ para diferenciar causa respiratória de metabólica.');
  }
  return L.length?L.map(x=>'• '+x).join('<br>')+`<br><i>Avaliação pela estratégia ${stg}. Confirme com a gasometria completa.</i>`:''};
