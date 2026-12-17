@@ -1,5 +1,5 @@
 // Service worker: guarda o app e as bibliotecas para uso sem internet.
-const V = 'calculadora-gdp-v102';
+const V = 'calculadora-gdp-v103';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png'];
 const CDN = [
   'https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js',
